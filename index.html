@@ -1,87 +1,50 @@
-<!DOCTYPE html>
-<html lang="de">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Gebrüder Rende Gerüstbau GmbH | Saarland</title>
-<style>
-body { margin: 0; font-family: Arial, sans-serif; background: #f9f9f9; color: #333; }
-header { background: url("https://images.unsplash.com/photo-1581090700227-1e37b190418e") center/cover no-repeat; height: 70vh; display: flex; align-items: center; justify-content: center; }
-header h1 { font-size: 3em; color: white; background: rgba(0,0,0,0.5); padding: 20px; border-radius: 10px; }
-nav { background: #222; padding: 15px; text-align: center; }
-nav a { color: white; margin: 0 15px; text-decoration: none; font-weight: bold; }
-section { padding: 50px 10%; }
-.services, .gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; }
-.card { background: white; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.1); overflow: hidden; }
-.card img { width: 100%; height: 180px; object-fit: cover; }
-.card h3 { margin: 15px; }
-.card p { margin: 0 15px 15px; }
-footer { text-align: center; padding: 20px; background: #222; color: white; }
-</style>
-</head>
-<body>
-
-<header>
-    <h1>Gebrüder Rende Gerüstbau GmbH</h1>
-</header>
-
-<nav>
-    <a href="#about">Über uns</a>
-    <a href="#services">Leistungen</a>
-    <a href="#gallery">Galerie</a>
-    <a href="#contact">Kontakt</a>
-</nav>
-
-<section id="about">
-    <h2>Über uns</h2>
-    <p>Die Gebrüder Rende Gerüstbau GmbH ist ein professioneller Gerüstbaubetrieb aus dem Saarland mit Sitz in Saarwellingen, der auf sichere, zuverlässige und maßgeschneiderte Gerüstlösungen spezialisiert ist. Unsere Projekte umfassen klassische Fassadengerüste, Spezialgerüste und Montagen für Bauvorhaben aller Art.:contentReference[oaicite:1]{index=1}</p>
-</section>
-
 <section id="services">
     <h2>Unsere Leistungen</h2>
-    <div class="services">
-        <div class="card">
-            <img src="https://images.unsplash.com/photo-1590650153855-d9e808231d41" alt="Fassadengerüst">
-            <h3>Fassadengerüste</h3>
-            <p>Aufbau und Montage sicherer und stabiler Fassadengerüste für Bau- und Sanierungsprojekte.</p>
+
+    <div class="grid">
+
+        <div class="card clickable" onclick="toggleInfo('service1')">
+            <img src="https://images.unsplash.com/photo-1590650153855-d9e808231d41">
+            <div>
+                <h3>Fassadengerüste</h3>
+                <p>Klicken für Details</p>
+                <div id="service1" class="hidden">
+                    <p>
+                        Planung, Aufbau und Abbau von Fassadengerüsten
+                        für Neubau, Sanierung und Renovierung.
+                        Sicherheit nach aktuellen Vorschriften.
+                    </p>
+                </div>
+            </div>
         </div>
-        <div class="card">
-            <img src="https://images.unsplash.com/photo-1581093588401-16e7c06c46f6" alt="Spezialgerüst">
-            <h3>Spezialgerüste</h3>
-            <p>Individuelle Spezialgerüste für anspruchsvolle Bauaufgaben.</p>
+
+        <div class="card clickable" onclick="toggleInfo('service2')">
+            <img src="https://images.unsplash.com/photo-1581093588401-16e7c06c46f6">
+            <div>
+                <h3>Spezialgerüste</h3>
+                <p>Klicken für Details</p>
+                <div id="service2" class="hidden">
+                    <p>
+                        Maßgeschneiderte Speziallösungen für Industrie,
+                        Kirchen, Brücken und Sonderkonstruktionen.
+                    </p>
+                </div>
+            </div>
         </div>
-        <div class="card">
-            <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c" alt="Innenraum">
-            <h3>Innen- & Raumgerüste</h3>
-            <p>Flexible Gerüste auch für Innenräume und schwere Zugänge.</p>
+
+        <div class="card clickable" onclick="toggleInfo('service3')">
+            <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c">
+            <div>
+                <h3>Innen- & Raumgerüste</h3>
+                <p>Klicken für Details</p>
+                <div id="service3" class="hidden">
+                    <p>
+                        Flexible Raum- und Deckengerüste für
+                        Innenarbeiten, Hallen und schwer zugängliche Bereiche.
+                    </p>
+                </div>
+            </div>
         </div>
+
     </div>
 </section>
-
-<section id="gallery">
-    <h2>Projekt-Galerie</h2>
-    <div class="gallery">
-        <img class="card" src="https://images.unsplash.com/photo-1503387762-592deb58ef4e" alt="Gerüstbau Projekt">
-        <img class="card" src="https://images.unsplash.com/photo-1523413651479-597eb2da0ad6" alt="Baugerüst">
-        <img class="card" src="https://images.unsplash.com/photo-1585128792020-803d29415281" alt="Gerüst Team">
-        <img class="card" src="https://images.unsplash.com/photo-1597008641621-38f6eeb4d82f" alt="Arbeitssicherheit">
-    </div>
-</section>
-
-<section id="contact">
-    <h2>Kontakt</h2>
-    <p>
-        📍 Werner-von-Siemens-Str. 40d, 66793 Saarwellingen, Saarland, Deutschland<br>
-        📞 Telefon: <a href="tel:+496838864830">+49 6838 864830</a><br>
-        📠 Fax: 06838 8648319<br>
-        📧 E-Mail: <a href="mailto:info@rende.org">info@rende.org</a><br>
-        🌐 Website: <a href="https://www.spezialgeruestbau-rende.de">spezialgeruestbau-rende.de</a>
-    </p>
-</section>
-
-<footer>
-    <p>&copy; 2026 Gebrüder Rende Gerüstbau GmbH – Alle Rechte vorbehalten.</p>
-</footer>
-
-</body>
-</html>
